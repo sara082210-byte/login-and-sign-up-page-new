@@ -3,9 +3,129 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login & singup</title>
+     <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+      <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-</body>
+    <div class="container"> 
+        <div class="form-section">
+             
+             <div class="form-container active" id="loginform"></div>
+              <h1 class="form-title">Welcome Back</h1>
+               <p class="formsubtitle">Sign in your account to continue your journey</p>
+           
+              <form id="loginFormSubmit"></form>
+               <div class="formgroup"></div>
+                  <input type="email" class="form-control" placeholder="Email Address"required >
+                  <i class="fas fa-envelope"></i>
+                </div> 
+             
+                <div class="formgroup"></div>
+                  <input type="password" class="form-control" placeholder="password"required >
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+   
+                    <div class="formforgotpassword"></div>
+                         <a href="#" onclick="ShowForgotPassword()">Forgot password</a>
+                    </div>
+
+                    <button class="btn-primary" type="submit">
+                      <i class="fas fa-spinner loading"></i>                 
+                            <span class="btn-text">Sign In</span>
+                    </button>
+                  </form>
+              
+                    <div class="social-login">
+                      <div class="social-title">Or continue with
+                          <div class="social-buttons">
+                    
+                            <div class="social-btn facebook" onclick="socialLogin('facebook')" >
+                         <i class="fa-brands fa-facebook"></i>
+                      </div>
+                  
+                      <div class="social-btn google" onclick="socialLogin('google')" >
+                         <i class="fa-brands fa-google"></i>
+                      </div>
+                  
+                  <div class="social-btn twitter" onclick="socialLogin('twitter')" >
+                         <i class="fa-brands fa-twitter"></i>
+                      </div>
+                      </div>       
+                    </div>
+                    <div class="form-switch">
+                      Don't have an account? <a href="#" onclick="showSignup()">create one</a>
+                      
+
+
+                    </div>
+                    
+                  
+                  </div>
+               singup form
+               
+               <div class="form-container active" id="Signupform"></div>
+              <h1 class="form-title">Welcome Back</h1>
+               <p class="formsubtitle">Sign in your account to continue your journey</p>
+           
+              <form id="loginFormSubmit"></form>
+               <div class="formgroup"></div>
+                  <input type="email" class="form-control" placeholder="Email Address"required >
+                  <i class="fas fa-envelope"></i>
+                </div> 
+             
+                <div class="formgroup"></div>
+                  <input type="password" class="form-control" placeholder="password"required >
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+   
+                    <div class="formforgotpassword"></div>
+                         <a href="#" onclick="ShowForgotPassword()">Forgot password</a>
+                    </div>
+
+                    <button class="btn-primary" type="submit">
+                      <i class="fas fa-spinner loading"></i>                 
+                            <span class="btn-text">Sign In</span>
+                    </button>
+                  </form>
+              
+                    <div class="social-login">
+                      <div class="social-title">Or continue with
+                          <div class="social-buttons">
+                    
+                            <div class="social-btn facebook" onclick="socialLogin('facebook')" >
+                         <i class="fa-brands fa-facebook"></i>
+                      </div>
+                  
+                      <div class="social-btn google" onclick="socialLogin('google')" >
+                         <i class="fa-brands fa-google"></i>
+                      </div>
+                  
+                  <div class="social-btn twitter" onclick="socialLogin('twitter')" >
+                         <i class="fa-brands fa-twitter"></i>
+                      </div>
+                      </div>       
+                    </div>
+                    <div class="form-switch">
+                      Don't have an account? <a href="#" onclick="showSignup()">create one</a>
+                      
+
+
+                    </div>
+                    
+                  
+                  </div>
+               
+               
+               
+               
+                </div>
+              </div>
+                  </body>
+                </html>
+
+<script src="script.js"></script>
+
 </html>
