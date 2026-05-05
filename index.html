@@ -1,130 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login & singup</title>
-     <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & singup</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-      <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class="container"> 
-        <div class="form-section">
-             
-             <div class="form-container active" id="loginform"></div>
-              <h1 class="form-title">Welcome Back</h1>
-               <p class="formsubtitle">Sign in your account to continue your journey</p>
-           
-              <form id="loginFormSubmit"></form>
-               <div class="formgroup"></div>
-                  <input type="email" class="form-control" placeholder="Email Address"required >
-                  <i class="fas fa-envelope"></i>
-                </div> 
-             
-                <div class="formgroup"></div>
-                  <input type="password" class="form-control" placeholder="password"required >
-                  <i class="fa-solid fa-envelope"></i>
-                </div>
-   
-                    <div class="formforgotpassword"></div>
-                         <a href="#" onclick="ShowForgotPassword()">Forgot password</a>
-                    </div>
+  <div class="container">
+    <div class="form-section">
 
-                    <button class="btn-primary" type="submit">
-                      <i class="fas fa-spinner loading"></i>                 
-                            <span class="btn-text">Sign In</span>
-                    </button>
-                  </form>
-              
-                    <div class="social-login">
-                      <div class="social-title">Or continue with
-                          <div class="social-buttons">
-                    
-                            <div class="social-btn facebook" onclick="socialLogin('facebook')" >
-                         <i class="fa-brands fa-facebook"></i>
-                      </div>
-                  
-                      <div class="social-btn google" onclick="socialLogin('google')" >
-                         <i class="fa-brands fa-google"></i>
-                      </div>
-                  
-                  <div class="social-btn twitter" onclick="socialLogin('twitter')" >
-                         <i class="fa-brands fa-twitter"></i>
-                      </div>
-                      </div>       
-                    </div>
-                    <div class="form-switch">
-                      Don't have an account? <a href="#" onclick="showSignup()">create one</a>
-                      
+      <div class="form-container active" id="loginform"></div>
+      <h1 class="form-title">Welcome Back</h1>
+      <p class="formsubtitle">Sign in your account to continue your journey</p>
 
+      <form id="loginFormSubmit">
+        <div class="formgroup">
+          <input type="email"
+           class="form-control"
+            placeholder="Email Address" required>
+          <i class="fas fa-envelope"></i>
+        </div>
 
-                    </div>
-                    
-                  
-                  </div>
-               singup form
-               
-               <div class="form-container active" id="Signupform"></div>
-              <h1 class="form-title">Welcome Back</h1>
-               <p class="formsubtitle">Sign in your account to continue your journey</p>
-           
-              <form id="loginFormSubmit"></form>
-               <div class="formgroup"></div>
-                  <input type="email" class="form-control" placeholder="Email Address"required >
-                  <i class="fas fa-envelope"></i>
-                </div> 
-             
-                <div class="formgroup"></div>
-                  <input type="password" class="form-control" placeholder="password"required >
-                  <i class="fa-solid fa-envelope"></i>
-                </div>
-   
-                    <div class="formforgotpassword"></div>
-                         <a href="#" onclick="ShowForgotPassword()">Forgot password</a>
-                    </div>
+        <div class="formgroup">
+          <input type="password" class="form-control" placeholder="password" required>
+          <i class="fa-solid fa-lock"></i>
+        </div>
 
-                    <button class="btn-primary" type="submit">
-                      <i class="fas fa-spinner loading"></i>                 
-                            <span class="btn-text">Sign In</span>
-                    </button>
-                  </form>
-              
-                    <div class="social-login">
-                      <div class="social-title">Or continue with
-                          <div class="social-buttons">
-                    
-                            <div class="social-btn facebook" onclick="socialLogin('facebook')" >
-                         <i class="fa-brands fa-facebook"></i>
-                      </div>
-                  
-                      <div class="social-btn google" onclick="socialLogin('google')" >
-                         <i class="fa-brands fa-google"></i>
-                      </div>
-                  
-                  <div class="social-btn twitter" onclick="socialLogin('twitter')" >
-                         <i class="fa-brands fa-twitter"></i>
-                      </div>
-                      </div>       
-                    </div>
-                    <div class="form-switch">
-                      Don't have an account? <a href="#" onclick="showSignup()">create one</a>
-                      
+        <div class="formforgotpassword">
+          <a href="#" onclick="ShowForgotPassword()">Forgot password</a>
+        </div>
+
+        <button class="btn-primary" type="submit">
+          <i class="fas fa-spinner loading"></i>
+          <span class="btn-text">Sign In</span>
+        </button>
+      </form>
+
+      <div class="social-login">
+        <div class="social-title">Or Sign up with
+          <div class="social-buttons">
+
+            <div class="social-btn facebook" onclick="socialLogin('facebook')">
+              <i class="fa-brands fa-facebook"></i>
+            </div>
+
+            <div class="social-btn google" onclick="socialLogin('google')">
+              <i class="fa-brands fa-google"></i>
+            </div>
+
+            <div class="social-btn twitter" onclick="socialLogin('twitter')">
+              <i class="fa-brands fa-twitter"></i>
+            </div>
+          </div>
+        </div>
+        <div class="form-switch">
+          Don't have an account? <a href="#" onclick="showSignup()">create one</a>
+        </div>
+      </div>
+      singup form
+
+      <div class="form-container active" id="Full name"></div>
+      <h1 class="form-title">Create Account</h1>
+      <p class="formsubtitle">Join thousands of users and start your journey today</p>
+
+      <form id="SignupFormSubmit"></form>
+
+      <div class="formgroup"></div>
+      <input type="text" class="form-control" placeholder="Full name" required>
+      <i class="fa-solid fa-user"></i>
+    </div>
 
 
-                    </div>
-                    
-                  
-                  </div>
-               
-               
-               
-               
-                </div>
-              </div>
-                  </body>
-                </html>
+    <div class="formgroup"></div>
+    <input type="email" class="form-control" placeholder="Email Address" required>
+    <i class="fas fa-envelope"></i>
+  </div>
+
+  <div class="formgroup"></div>
+  <input type="password" class="form-control" placeholder="Confirm password" required>
+  <i class="fa-solid fa-envelope"></i>
+  </div>
+
+  <div class="checkbox-group"></div>
+  <input type="checkbox" id="terms" required>
+  <label for="terms">I agree to the<a href="#" styles="color: #3b82f6; font weight: 600;">Terms of service</a>and <a
+      href="#">Privacy Policy</a>"</label>
+  </div>
+
+  <button class="btn-primary" type="submit">
+    <i class="fas fa-spinner loading"></i>
+    <span class="btn-text">Sign In</span>
+  </button>
+  </form>
+
+  <div class="social-login">
+    <div class="social-title">Or Signup with
+      <div class="social-buttons">
+
+        <div class="social-btn facebook" onclick="socialLogin('facebook')">
+          <i class="fa-brands fa-facebook"></i>
+        </div>
+
+        <div class="social-btn google" onclick="socialLogin('google')">
+          <i class="fa-brands fa-google"></i>
+        </div>
+
+        <div class="social-btn twitter" onclick="socialLogin('twitter')">
+          <i class="fa-brands fa-twitter"></i>
+        </div>
+      </div>
+    </div>
+    <div class="form-switch">
+      Already have an account? <a href="#" onclick="showLogin()">Sign in</a>
+
+
+
+    </div>
+  </div>
+
+
+  <div class="form-container active" id="forgotform"></div>
+  <h1 class="form-title">Reset password</h1>
+  <p class="formsubtitle">Enter your email address and we'll send you notification to reset your password</p>
+
+  <form id="forgotFormSubmit"></form>
+
+  <div class="formgroup"></div>
+  <input type="email" class="form-control" placeholder="Email Address" required>
+  <i class="fas fa-lock"></i>
+  </div>
+
+  <button class="btn-primary" type="submit">
+    <i class="fas fa-spinner loading"></i>
+    <span class="btn-text">Send reset instruction</span>
+  </button>
+  </form>
+
+
+  </div>
+  <div class="form-switch">
+    Remember your password? <a href="#" onclick="showLogin()">Sign in</a>
+</div>
+ </div>
+
+
+  </div>
+</div class="image-section">
+<div class="floating-shapes"></div>
+<div class="image-content">
+  <h2>Hello, Frieds</h2>
+  <p>Enter your personal details and start your journey with us today</p>
+</div>
+</body>
+
+</html>
 
 <script src="script.js"></script>
 
